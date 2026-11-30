@@ -1,0 +1,14 @@
+/* Shared header from the approved portfolio preview. Scoped so legacy and gallery content keep their own styles. */
+header.jz-site-header.brand-header{box-sizing:border-box;position:relative;z-index:10;display:flex;align-items:center;gap:clamp(12px,2.2vw,36px);margin:0;padding:13px clamp(16px,4vw,62px);text-align:left;background:#211c21;color:#fff;border-bottom:1px solid #483841;font-family:"Segoe UI",Arial,sans-serif;line-height:1.65}
+.jz-site-header.brand-header *{box-sizing:border-box}
+.jz-site-header.brand-header .identity{display:block;flex:0 1 auto;border:0}
+.jz-site-header.brand-header .identity img{display:block;width:154px;height:49px;max-width:100%;object-fit:contain;margin:auto}
+.jz-site-header.brand-header nav{position:static;display:flex;align-items:center;justify-content:flex-end;flex-wrap:wrap;gap:3px clamp(10px,1.7vw,26px);margin:0 0 0 auto;padding:0;border:0;background:transparent;text-align:left}
+.jz-site-header.brand-header nav a{display:inline-flex;align-items:center;min-height:44px;padding:0;color:#fff;font-size:15px;letter-spacing:.03em;text-decoration:none;border:0}
+.jz-site-header.brand-header nav a:hover,.jz-site-header.brand-header nav a[aria-current=page]{color:#ffd3cd}
+.jz-site-header.brand-header nav a[aria-current=page]{border-bottom:1px solid #e8b3ad}
+.jz-site-header.brand-header nav .contact-link{border:1px solid #cf9d99;padding:7px 18px;border-radius:4px}
+.jz-site-header.brand-header .theme-toggle{display:inline-flex;align-items:center;gap:8px;min-height:40px;padding:6px 12px;margin:0;border-radius:4px;border:1px solid #cf9d99;color:#fff;background:transparent;box-shadow:none;font:inherit;font-size:14px;line-height:1.65;cursor:pointer}
+.jz-site-header :focus-visible{outline:2px solid #ffd3cd;outline-offset:3px}
+@media(max-width:960px){.jz-site-header.brand-header nav{gap:2px 13px}}
+@media(max-width:630px){header.jz-site-header.brand-header{display:block}.jz-site-header.brand-header .identity img{margin:0}.jz-site-header.brand-header nav{justify-content:flex-start;margin:5px 0 0}}
