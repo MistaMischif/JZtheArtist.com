@@ -1,1 +1,6 @@
-(()=>{const root=document.documentElement,b=document.getElementById('themeToggle'),label=document.getElementById('themeLabel');if(!b)return;const set=(dark)=>{root.dataset.theme=dark?'dark':'light';label.textContent=dark?'Light':'Dark';b.setAttribute('aria-pressed',String(dark));b.setAttribute('aria-label','Switch to '+(dark?'light':'dark')+' theme');};set(false);b.addEventListener('click',()=>set(root.dataset.theme!=='dark'));document.querySelectorAll('.brand-header nav a').forEach(a=>{const path=location.pathname.split('/').pop()||'index.html';if(a.getAttribute('href')===path)a.setAttribute('aria-current','page');});})();
+(() => {
+  const page = location.pathname.split('/').pop() || 'index.html';
+  document.querySelectorAll('.brand-header nav a').forEach((link) => {
+    if (link.getAttribute('href') === page) link.setAttribute('aria-current', 'page');
+  });
+})();

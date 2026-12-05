@@ -1,8 +1,8 @@
 /* Shared header from the approved portfolio preview. Scoped so legacy and gallery content keep their own styles. */
-header.jz-site-header.brand-header{box-sizing:border-box;position:relative;z-index:10;display:flex;align-items:center;gap:clamp(12px,2.2vw,36px);margin:0;padding:13px clamp(16px,4vw,62px);text-align:left;background:#211c21;color:#fff;border-bottom:1px solid #483841;font-family:"Segoe UI",Arial,sans-serif;line-height:1.65}
+header.jz-site-header.brand-header{box-sizing:border-box;position:relative;z-index:10;display:flex;align-items:center;gap:clamp(12px,2.2vw,36px);margin:0;padding:6px clamp(16px,4vw,62px);text-align:left;background:#560c14;color:#fff;border-bottom:1px solid #76202a;font-family:"Segoe UI",Arial,sans-serif;line-height:1.65}
 .jz-site-header.brand-header *{box-sizing:border-box}
 .jz-site-header.brand-header .identity{display:block;flex:0 1 auto;border:0}
-.jz-site-header.brand-header .identity img{display:block;width:154px;height:49px;max-width:100%;object-fit:contain;margin:auto}
+.jz-site-header.brand-header .identity img{display:block;width:154px;height:39px;max-width:100%;object-fit:contain;margin:auto}
 .jz-site-header.brand-header nav{position:static;display:flex;align-items:center;justify-content:flex-end;flex-wrap:wrap;gap:3px clamp(10px,1.7vw,26px);margin:0 0 0 auto;padding:0;border:0;background:transparent;text-align:left}
 .jz-site-header.brand-header nav a{display:inline-flex;align-items:center;min-height:44px;padding:0;color:#fff;font-size:15px;letter-spacing:.03em;text-decoration:none;border:0}
 .jz-site-header.brand-header nav a:hover,.jz-site-header.brand-header nav a[aria-current=page]{color:#ffd3cd}
