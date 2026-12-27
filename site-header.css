@@ -12,3 +12,15 @@ header.jz-site-header.brand-header{box-sizing:border-box;position:relative;z-ind
 .jz-site-header :focus-visible{outline:2px solid #ffd3cd;outline-offset:3px}
 @media(max-width:960px){.jz-site-header.brand-header nav{gap:2px 13px}}
 @media(max-width:630px){header.jz-site-header.brand-header{display:block}.jz-site-header.brand-header .identity img{margin:0}.jz-site-header.brand-header nav{justify-content:flex-start;margin:5px 0 0}}
+
+/* Professional profile icons. GitHub, Hugging Face, Substack and X: Simple Icons (https://simpleicons.org/). LinkedIn: Font Awesome Free (attribution retained in SVG). */
+header.jz-site-header.brand-header{display:grid;grid-template-columns:auto minmax(0,1fr) auto;column-gap:clamp(12px,2vw,30px);row-gap:0}
+.jz-site-header.brand-header nav.jz-profile-links{justify-content:flex-end;flex-wrap:wrap;gap:2px;margin:0;padding:0}
+.jz-site-header.brand-header nav.jz-profile-links a,.brand-footer nav.jz-profile-links a{box-sizing:border-box;display:inline-flex;align-items:center;justify-content:center;flex:0 0 44px;width:44px;min-height:44px;padding:0;color:#f9e6bd;border:0;border-radius:4px;text-decoration:none}
+.jz-site-header.brand-header nav.jz-profile-links a svg,.brand-footer nav.jz-profile-links a svg{display:block;width:22px;height:22px;flex:none;fill:currentColor}
+.jz-site-header.brand-header nav.jz-profile-links a:hover,.brand-footer nav.jz-profile-links a:hover{color:#fff;background:rgba(255,255,255,.12)}
+.brand-footer nav.jz-profile-links{display:flex;flex:0 0 auto;align-items:center;justify-content:center;flex-wrap:wrap;gap:2px}
+.brand-footer nav.jz-profile-links a{color:#e3c689}
+.brand-footer nav.jz-profile-links a:focus-visible{outline:2px solid #e3c689;outline-offset:2px}
+@media(max-width:1150px){header.jz-site-header.brand-header{grid-template-columns:auto minmax(0,1fr)}.jz-site-header.brand-header nav.jz-profile-links{grid-column:1/-1;justify-content:flex-end}}
+@media(max-width:630px){header.jz-site-header.brand-header{display:block}.jz-site-header.brand-header nav.jz-profile-links{justify-content:flex-start;margin-top:3px;border-top:1px solid #76202a}.brand-footer nav.jz-profile-links{flex:1 0 100%;border-top:1px solid #414141;padding-top:7px}}
